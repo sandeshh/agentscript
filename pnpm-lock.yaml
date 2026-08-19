@@ -727,6 +727,57 @@ importers:
         specifier: ^0.25.10
         version: 0.25.10
 
+  packages/portable-compiler:
+    dependencies:
+      '@agentscript/agentscript-dialect':
+        specifier: workspace:*
+        version: link:../../dialect/agentscript
+      '@agentscript/language':
+        specifier: workspace:*
+        version: link:../language
+      '@agentscript/parser':
+        specifier: workspace:*
+        version: link:../parser
+      '@agentscript/portable-schema':
+        specifier: workspace:*
+        version: link:../portable-schema
+      '@agentscript/types':
+        specifier: workspace:*
+        version: link:../types
+    devDependencies:
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.6
+        version: 3.2.6(@types/debug@4.1.12)(@types/node@24.10.9)(jiti@2.6.1)(lightningcss@1.32.0)(terser@5.46.0)(tsx@4.21.0)(yaml@2.9.0)
+
+  packages/portable-schema:
+    dependencies:
+      zod:
+        specifier: ^4.4.3
+        version: 4.4.3
+    devDependencies:
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.6
+        version: 3.2.6(@types/debug@4.1.12)(@types/node@24.10.9)(jiti@2.6.1)(lightningcss@1.32.0)(terser@5.46.0)(tsx@4.21.0)(yaml@2.9.0)
+
+  packages/runtime-core:
+    dependencies:
+      '@agentscript/portable-schema':
+        specifier: workspace:*
+        version: link:../portable-schema
+    devDependencies:
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.6
+        version: 3.2.6(@types/debug@4.1.12)(@types/node@24.10.9)(jiti@2.6.1)(lightningcss@1.32.0)(terser@5.46.0)(tsx@4.21.0)(yaml@2.9.0)
+
   packages/types:
     devDependencies:
       typescript:
